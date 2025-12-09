@@ -1,0 +1,9 @@
+Architecture: amd64
+Description: RGR
+Maintainer: example@example.com
+Package: cipherproject
+Priority: optional
+Section: devel
+Version: 1.0.0
+Installed-Size: 365
+
